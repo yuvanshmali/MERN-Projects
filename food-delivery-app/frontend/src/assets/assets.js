@@ -223,7 +223,7 @@ export const food_list = [
     },
     {
         _id: 14,
-        name: "Vegan Sandwich",
+        name: "Toasted sandwich stuffed with grilled chicken, mayo & veggies.",
         image: food_14,
         price: 179,
         description: "Dairy-free sandwich packed with greens & vegan sauce.",
@@ -338,7 +338,7 @@ export const food_list = [
         name: "Chicken Pasta",
         image: food_28,
         price: 269,
-        description: "Chicken pasta cooked in creamy sauce with Italian seasoning.",
+        description: "  ",
         category: "Pasta"
     },
     {
