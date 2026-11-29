@@ -6,7 +6,7 @@ import razorpay from "../config/razorpay.js";
 // placing user order from fronted
 const placeOrder = async (req, res) => {
 
-    const frontend_url = "http://localhost:5173";
+    const frontend_url = process.env.FRONTEND_URL;
 
     try {
 
