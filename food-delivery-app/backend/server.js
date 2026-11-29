@@ -10,7 +10,7 @@ import orderRouter from "./routes/orderRoute.js";
 
 // app config
 const app = express();
-const port = 4000;
+const port = process.env.PORT || 4000; //Host karte time 4000 se PORT par shift hojaega (in render)
 
 // middlewares
 app.use(express.json());
