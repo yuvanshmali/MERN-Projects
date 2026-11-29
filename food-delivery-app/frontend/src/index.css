@@ -1,9 +1,5 @@
 @import "tailwindcss";
 
-.header {
-  background-image: url('/header_img.png');
-}
-
 .fade-in {
   animation: fadeIn 1.5s ease-in-out;
 }
