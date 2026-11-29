@@ -223,7 +223,7 @@ export const food_list = [
     },
     {
         _id: 14,
-        name: "Toasted sandwich stuffed with grilled chicken, mayo & veggies.",
+        name: "Vegan Sandwich.",
         image: food_14,
         price: 179,
         description: "Dairy-free sandwich packed with greens & vegan sauce.",
