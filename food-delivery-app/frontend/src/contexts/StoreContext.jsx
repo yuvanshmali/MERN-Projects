@@ -8,7 +8,7 @@ export const StoreContext = createContext();
 export const StoreContextProvider = (props) => {
 
     const [cartItem, setCartItem] = useState({});
-    const url = import.meta.env.VITE_BACKEND_URL || "http://localhost:4000";
+    const url = import.meta.env.VITE_BACKEND_URL;
     const [token, setToken] = useState("");
 
     const [food_list, setFoodList] = useState([]);
