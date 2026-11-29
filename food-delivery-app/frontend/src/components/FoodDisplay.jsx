@@ -2,6 +2,7 @@ import React, { useContext } from "react";
 import { StoreContext } from "../contexts/StoreContext";
 import FoodItem from "./FoodItem";
 
+
 const FoodDisplay = ({category}) => {
 
     const { food_list } = useContext(StoreContext)
